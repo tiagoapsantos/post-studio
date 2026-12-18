@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Copy, Sparkles } from 'lucide-react';
+import { Check, Copy } from 'lucide-react';
 import {
   FORMATS,
   PRESETS,
@@ -113,8 +113,7 @@ export function App() {
             </div>
 
             <div>
-              <span className="mb-2 flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-widest text-stone-500">
-                <Sparkles className="h-3 w-3 text-[#c2410c]" />
+              <span className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-stone-500">
                 3. Modelos Rápidos de Copy
               </span>
               <div className="flex flex-wrap gap-2">
